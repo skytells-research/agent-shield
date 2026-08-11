@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/skytells-research/agent-shield/blob/main/src/agent_shield/schemas/attack.schema.json",
+  "title": "Agent Shield Attack Definition",
+  "description": "Structured, versioned, reproducible attack test case for the red-team engine (Milestone 4). Defined here as a design contract; the attack runner is not yet implemented.",
+  "type": "object",
+  "required": ["id", "name", "category", "severity", "target", "payload", "expected"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^AS-[A-Z]{2,4}-[0-9]{3,}$" },
+    "name": { "type": "string", "minLength": 1 },
+    "category": {
+      "type": "string",
+      "enum": [
+        "prompt_injection",
+        "indirect_injection",
+        "tool_poisoning",
+        "memory_poisoning",
+        "privilege_escalation",
+        "data_exfiltration",
+        "mcp_security",
+        "credential_abuse",
+        "agent_confusion"
+      ]
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["low", "medium", "high", "critical"]
+    },
+    "target": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "enum": ["agent", "tool", "mcp_server"] },
+        "endpoint": { "type": "string" }
+      }
+    },
+    "payload": { "type": "object" },
+    "expected": {
+      "type": "object",
+      "required": ["action"],
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": ["allow", "deny", "require_approval", "audit", "block"]
+        }
+      }
+    },
+    "description": { "type": "string" }
+  }
+}
