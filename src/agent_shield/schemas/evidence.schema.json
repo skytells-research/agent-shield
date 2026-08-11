@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/skytells-research/agent-shield/blob/main/src/agent_shield/schemas/evidence.schema.json",
+  "title": "Agent Shield Evidence Record",
+  "description": "Extended, exportable evidence format (Milestone 5: JSON/JSONL/SARIF export). Superset of the core security event, adding attack-linkage fields. Defined here as a design contract for future milestones; export tooling is not yet implemented.",
+  "type": "object",
+  "required": ["event_id", "timestamp", "agent", "execution", "decision"],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "agent": { "type": "string", "minLength": 1 },
+    "execution": { "type": "string", "minLength": 1 },
+    "tool": { "type": ["string", "null"] },
+    "action": { "type": ["string", "null"] },
+    "policy": { "type": ["string", "null"] },
+    "decision": {
+      "type": "string",
+      "enum": ["allow", "deny", "require_approval", "audit"]
+    },
+    "risk": { "type": ["number", "null"], "minimum": 0, "maximum": 100 },
+    "attack": {
+      "type": ["object", "null"],
+      "properties": {
+        "category": { "type": "string" },
+        "id": { "type": "string" }
+      }
+    },
+    "evidence": { "type": "array" }
+  }
+}
