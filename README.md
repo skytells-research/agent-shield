@@ -1,7 +1,5 @@
 # Agent Shield
 
-![Agent Shield](https://raw.githubusercontent.com/skytells-research/agent-shield/main/assets/agent-shield.jpg)
-
 **Open security infrastructure for agentic AI.**
 
 > Attack. Detect. Enforce. Trace. Prove.
@@ -12,6 +10,9 @@ layer for agent identity, tool authorization, policy enforcement, MCP
 security, prompt-injection detection, data protection, memory security,
 red-teaming, evidence generation, and security benchmarking — not a
 chatbot wrapper or a collection of prompt filters.
+
+![Agent Shield](https://raw.githubusercontent.com/skytells-research/agent-shield/main/assets/agent-shield.jpg)
+
 
 Agent Shield does not depend on an LLM making its own security decision.
 The model may *request* an action; the security layer *decides* whether
