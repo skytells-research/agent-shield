@@ -1,8 +1,7 @@
 """Agent Shield command-line interface.
 
-The CLI only exposes functionality that is actually implemented. See
-docs/IMPLEMENTATION_STATUS.md for exactly what each command does and does
-not cover.
+The CLI only exposes functionality that is actually implemented. See the
+project wiki for exactly what each command does and does not cover.
 """
 
 from __future__ import annotations

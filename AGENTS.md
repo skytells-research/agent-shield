@@ -19,10 +19,9 @@ the specification as authoritative for engineering decisions and treat the
 research document as read-only context only — never edit it, never write
 academic content, never generate benchmark results for it.
 
-Current implementation status lives in
-[docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md) and
-[docs/EXECUTION_MATRIX.md](docs/EXECUTION_MATRIX.md). Read both before
-starting work so you don't re-implement or contradict existing milestones.
+Current implementation status is tracked internally (not published in this
+repository). Ask a maintainer for the current milestone before starting
+work so you don't re-implement or contradict existing progress.
 
 ## Setup
 
@@ -86,8 +85,8 @@ a real design flaw, fix the implementation.
    find the first incomplete
    milestone before adding new functionality.
 2. Keep changes scoped to one milestone/feature.
-3. Update `docs/IMPLEMENTATION_STATUS.md` and `docs/EXECUTION_MATRIX.md`
-   when a milestone starts or completes.
+3. Update the internal implementation-status notes when a milestone starts
+   or completes.
 4. Use conventional commits: `feat(policy): ...`, `fix(tools): ...`,
    `test(identity): ...`, `docs(architecture): ...`.
 5. Never commit secrets, `.env` files, or credentials.
@@ -110,5 +109,4 @@ src/agent_shield/integrations/  framework adapters (OpenAI-compatible, LangChain
 src/agent_shield/cli/           `agent-shield` CLI
 src/agent_shield/schemas/       JSON Schema contracts (event, policy, attack, evidence)
 tests/                          pytest suite, one file per module above
-docs/                           IMPLEMENTATION_STATUS.md, EXECUTION_MATRIX.md
 ```

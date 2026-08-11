@@ -56,8 +56,8 @@ docs(architecture): document the tool interception pipeline
 ## Pull requests
 
 - Keep changes scoped to a single milestone/feature where possible.
-- Update `docs/IMPLEMENTATION_STATUS.md` and `docs/EXECUTION_MATRIX.md`
-  when completing or starting a milestone.
+- Update internal implementation-status notes when completing or starting
+  a milestone.
 - Describe the security implications of the change, if any.
 
 ## Reporting vulnerabilities

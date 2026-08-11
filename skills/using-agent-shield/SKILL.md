@@ -171,7 +171,6 @@ from real executions, never estimated.
 - `ARCHITECTURE.md` — full package/data-flow breakdown.
 - `THREAT_MODEL.md` — threats addressed, OWASP Top 10 for LLM Applications
   mapping, and explicit limitations.
-- `docs/IMPLEMENTATION_STATUS.md` — exactly what is implemented vs. not.
 - The project wiki (`wiki/Home.md` or the repository's GitHub Wiki tab).
 
 ## Common mistakes to avoid

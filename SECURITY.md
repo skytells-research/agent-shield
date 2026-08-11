@@ -27,10 +27,8 @@ In scope:
 
 Out of scope (for now, until implemented):
 
-- Components not yet built — see
-  [docs/IMPLEMENTATION_STATUS.md](docs/IMPLEMENTATION_STATUS.md). Do not
-  report theoretical issues in unimplemented milestones (e.g. MCP gateway,
-  detection engine, red-team runner); track those as regular issues instead.
+- Components not yet built. Do not report theoretical issues in
+  unimplemented milestones; track those as regular issues instead.
 
 ## Disclosure
 

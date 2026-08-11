@@ -15,13 +15,12 @@ depending on any single LLM provider or agent framework.
 - [MCP Security](MCP-Security) — server trust and tool allowlisting.
 - [Detection Engine](Detection-Engine) — modular prompt-injection detection.
 - [Red Teaming and Benchmarking](Red-Teaming-and-Benchmarking) — attack cases and reports.
+- [References](References) — cited research (LAAF, hidden-boundaries article).
 - [FAQ](FAQ) — common questions.
 
 ## Quick links
 
 - [README](https://github.com/skytells-research/agent-shield#readme)
-- [Implementation status](https://github.com/skytells-research/agent-shield/blob/main/docs/IMPLEMENTATION_STATUS.md)
-- [Execution matrix](https://github.com/skytells-research/agent-shield/blob/main/docs/EXECUTION_MATRIX.md)
 - [Security policy](https://github.com/skytells-research/agent-shield/blob/main/SECURITY.md)
 
 ## Mantra
