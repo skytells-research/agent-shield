@@ -10,8 +10,9 @@ see [Limitations](#limitations).
 
 Agent Shield's threat coverage and red-team validation approach is
 aligned with the [OWASP Top 10 for LLM Applications](https://owasp.org/www-project-top-10-for-large-language-model-applications/),
-and informed by Skytells Research's internal LAAF (Logic-Layer Automated
-Attack Framework) methodology for validating agentic systems against it.
+and informed by the LAAF (Logic-Layer Automated Attack Framework)
+red-teaming methodology (Atta et al., 2026) — see the project wiki's
+[References](../../wiki/References) page for the full citation.
 This is a mapping, not a certification — see [Limitations](#limitations).
 
 | OWASP ID | Category | Agent Shield component(s) |

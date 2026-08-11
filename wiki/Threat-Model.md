@@ -18,7 +18,8 @@ Full document: [THREAT_MODEL.md](https://github.com/skytells-research/agent-shie
 | LLM10:2025 | Unbounded Consumption | Partial — identity expiry/capability scoping; no built-in rate limiting |
 
 This mapping describes intent and relevant components — it is **not** a
-compliance certification.
+compliance certification. See [References](References) for the LAAF paper
+and related citations.
 
 ## Key trust boundaries
 
