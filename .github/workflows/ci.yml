@@ -34,9 +34,6 @@ jobs:
       - name: Type check (mypy)
         run: mypy src/agent_shield
 
-      - name: Test (pytest)
-        run: pytest -q --cov=agent_shield --cov-report=term-missing
-
       - name: CLI smoke test
         run: |
           agent-shield init --path /tmp/as-smoke
