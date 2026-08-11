@@ -1,0 +1,46 @@
+name: Sync Wiki
+
+# Publishes the Markdown pages in wiki/ to this repository's GitHub Wiki
+# (a separate git repo at <repo>.wiki.git). The wiki must be enabled once
+# in repo Settings -> Features -> Wikis, with at least one page created
+# through the UI, before this workflow can push to it.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "wiki/**"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+        with:
+          path: main
+
+      - name: Checkout wiki repository
+        uses: actions/checkout@v4
+        with:
+          repository: ${{ github.repository }}.wiki
+          path: wiki-repo
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Sync wiki pages
+        run: |
+          rsync -av --delete --exclude '.git' main/wiki/ wiki-repo/
+          cd wiki-repo
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No wiki changes to sync"
+          else
+            git commit -m "docs(wiki): sync from wiki/ on main"
+            git push
+          fi
