@@ -1,0 +1,39 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/skytells-research/agent-shield/blob/main/src/agent_shield/schemas/event.schema.json",
+  "title": "Agent Shield Security Event",
+  "type": "object",
+  "required": [
+    "event_id",
+    "timestamp",
+    "event_type",
+    "agent_id",
+    "execution_id",
+    "tenant_id"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "event_id": { "type": "string", "minLength": 1 },
+    "timestamp": { "type": "string", "format": "date-time" },
+    "event_type": { "type": "string", "minLength": 1 },
+    "agent_id": { "type": "string", "minLength": 1 },
+    "execution_id": { "type": "string", "minLength": 1 },
+    "tenant_id": { "type": "string", "minLength": 1 },
+    "tool": { "type": ["string", "null"] },
+    "policy": { "type": ["string", "null"] },
+    "decision": {
+      "type": ["string", "null"],
+      "enum": ["allow", "deny", "require_approval", "audit", null]
+    },
+    "risk_score": {
+      "type": ["number", "null"],
+      "minimum": 0,
+      "maximum": 100
+    },
+    "data_classification": { "type": ["string", "null"] },
+    "attack": { "type": ["object", "null"] },
+    "reason": { "type": ["string", "null"] },
+    "evidence": { "type": "array" },
+    "metadata": { "type": "object" }
+  }
+}
