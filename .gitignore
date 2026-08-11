@@ -1,18 +1,68 @@
-__pycache__/
 internals/
+
+## Python
+__pycache__/
 *.py[cod]
-*.egg-info/
-.eggs/
+*$py.class
+*.so
+.Python
 build/
 dist/
+*.egg-info/
+.eggs/
+wheels/
+pip-wheel-metadata/
+.installed.cfg
+*.egg
+MANIFEST
+
+## Virtual environments
 .venv/
 venv/
-.env
-.env.*
+env/
+ENV/
+.python-version
+Pipfile.lock
+
+## Test / lint / type-check caches
 .mypy_cache/
+.dmypy.json
+dmypy.json
 .ruff_cache/
 .pytest_cache/
+.tox/
+.nox/
 .coverage
+.coverage.*
+coverage.xml
+*.cover
 htmlcov/
+.cache/
+
+## Jupyter
+.ipynb_checkpoints/
+
+## Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+## OS
 .DS_Store
+Thumbs.db
+
+## Env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+## Node (dashboard/tooling, if ever added)
+node_modules/
+npm-debug.log*
+
+## Logs and local artifacts
 *.log
+*.sqlite3
