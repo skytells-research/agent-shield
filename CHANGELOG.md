@@ -4,7 +4,9 @@ All notable changes to this project are documented in this file.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
-## [Unreleased]
+## [1.0.0] 
+
+Initial public release.
 
 ### Added
 
@@ -14,11 +16,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   closed on invalid/expired/malformed tokens. Optional `pyjwt` dependency
   (`pip install 'agent-shield[jwt]'`).
 - OWASP Top 10 for LLM Applications (2025) mapping in `THREAT_MODEL.md`,
-  referenced from `README.md`, informed by Skytells Research's LAAF
-  (Logic-Layer Automated Attack Framework) validation methodology.
+  informed by the LAAF (Logic-Layer Automated Attack Framework)
+  red-teaming methodology (Atta et al., 2026) — see `wiki/References.md`.
 - `wiki/` — GitHub-Wiki-ready documentation pages (Home, Architecture,
   Threat Model, Policy Guide, CLI Reference, MCP Security, Detection
-  Engine, Red Teaming & Benchmarking, FAQ) plus
+  Engine, Red Teaming & Benchmarking, References, FAQ) plus
   `.github/workflows/wiki-sync.yml` to publish them to the repository's
   GitHub Wiki.
 - `skills/using-agent-shield/SKILL.md` — a usage skill so AI coding
@@ -29,8 +31,6 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - 9 additional tests (130 total) covering identity-provider happy paths,
   unknown/expired tokens, bad JWT signatures, missing claims, and invalid
   trust levels.
-
-## [1.0.0] - 2026-08-10
 
 ### Added — Milestone 1: Foundation
 
